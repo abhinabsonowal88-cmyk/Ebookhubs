@@ -1,0 +1,6 @@
+{
+  "name": "Ebookhubs",
+  "description": "Premium Assam competitive examination study materials, handwritten notes, and 1000+ MCQs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
